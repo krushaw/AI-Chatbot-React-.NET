@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+.vscode/
+.env
+*.user
+*.suo
+__pycache__/
+*.pyc

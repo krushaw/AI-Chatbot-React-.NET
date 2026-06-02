@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>ChatBackend</RootNamespace>
+    <AssemblyName>ChatBackend</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Official Anthropic C# SDK (brings System.Text.Json 10.x transitively) -->
+    <PackageReference Include="Anthropic" Version="12.8.0" />
+
+    <!-- Redis for conversation state persistence -->
+    <PackageReference Include="StackExchange.Redis" Version="2.8.16" />
+    <PackageReference Include="Microsoft.Extensions.Caching.StackExchangeRedis" Version="9.0.0" />
+
+    <!-- OpenAPI / Swagger -->
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.9.0" />
+  </ItemGroup>
+
+</Project>
